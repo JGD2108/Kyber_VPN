@@ -13,6 +13,8 @@ This repository contains both backend and frontend pieces, helper scripts and no
 - Post-quantum crypto: uses liboqs (liboqs-python / oqs) for Kyber-based key exchange and encryption utilities.
 - Tests: small test scripts and experiments are included in `backend/`.
 
+See [`PROJECT_OVERVIEW.md`](PROJECT_OVERVIEW.md) for a detailed project summary — including architecture decisions, user flows, and resume-ready bullet points.
+
 ---
 
 ## Important: Azure / single-instance note
